@@ -4,7 +4,7 @@ This is a Next.js app built with **v0**, an AI pair programmer created by Vercel
 
 The tool allows for seamless deployment to Vercel's platform and provides easy customization of UI components using the **Shadcn/ui** library (which integrates well with Next.js and is deeply integrated with v0).
 
-# Results
+## Results
 
 This project demonstrates how AI can help create nearly production-ready modern web applications in significantly less time while achieving great results. 
 
@@ -12,14 +12,14 @@ This project demonstrates how AI can help create nearly production-ready modern 
 
 With good guidance and practice, you can quickly go from 0% to 60% completion and then refine the code further through additional prompts or manual coding.
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 - **Development**: v0 by Vercel
 - **Framework**: Next.js 15
 - **UI**: Shadcn/ui + Tailwind CSS
 - **TypeScript**
 
-# Prompts
+## Prompts
 
 ### Initial Creation
 ```
